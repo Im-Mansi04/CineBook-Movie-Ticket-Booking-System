@@ -1,0 +1,2 @@
+import { Film } from 'lucide-react';
+export default function Footer(){return <footer className="footer"><div className="container footer-inner"><div className="brand footer-brand"><span className="brand-mark"><Film size={18}/></span><span>CINE<span className="brand-accent">BOOK</span></span></div><span>Find your seat. Feel the story.</span><span>© {new Date().getFullYear()} CineBook · Student project</span></div></footer>}

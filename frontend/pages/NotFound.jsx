@@ -1,0 +1,1 @@
+import { Link } from 'react-router-dom';export default function NotFound(){return <div className="empty-state section"><h1>404</h1><h3>This scene is not in the movie.</h3><Link className="button" to="/">Back to home</Link></div>}

@@ -1,0 +1,12 @@
+const router = require('express').Router();
+const protect = require('../middleware/authMiddleware');
+const adminOnly = require('../middleware/adminMiddleware');
+const admin = require('../controllers/adminController');
+router.use(protect, adminOnly);
+router.get('/movies', admin.listAllMovies);
+router.post('/movies', admin.createMovie);
+router.put('/movies/:id', admin.updateMovie);
+router.delete('/movies/:id', admin.deleteMovie);
+router.post('/shows', admin.createShow);
+router.get('/bookings', admin.listBookings);
+module.exports = router;
